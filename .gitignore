@@ -1,3 +1,5 @@
 JSONParsing/src/JSONParsing.cpp
 JSONParsing/.vscode/
 JSONParsing/.github/
+littleFS/.gitignore
+littleFS/src/littleFS.cpp
